@@ -1,0 +1,21 @@
+{% load static %}
+<html>
+<head>
+    <title>User Profiles</title>
+</head>
+<body>
+
+<h2>User Profiles</h2>
+
+<ul>
+    {% for profile in profiles %}
+        <li>
+            Username: {{ profile.username }}
+            |
+            Age: {{ profile.age }}
+        </li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
